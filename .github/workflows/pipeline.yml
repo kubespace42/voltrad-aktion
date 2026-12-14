@@ -20,6 +20,9 @@ jobs:
     steps:
       - name: Code holen
         uses: actions/checkout@v7
+        
+      - name: Begrüßung
+        run: echo "Prüfung für Voltrad startet"
 
       - name: HTML-Aufbau prüfen
         run: npx --yes html-validate index.html
